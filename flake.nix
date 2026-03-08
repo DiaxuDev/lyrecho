@@ -1,5 +1,5 @@
 {
-  description = "go 1.25.0 dev flake";
+  description = "Lyrecho - terminal-based synchronized lyrics viewer";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
