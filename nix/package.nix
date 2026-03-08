@@ -41,6 +41,7 @@ buildGoModule (finalAttrs: {
     description = "Terminal-based synchronized lyrics viewer for linux music players";
     homepage = "https://github.com/karol-broda/lyrecho";
     license = lib.licenses.unlicense;
+    platform = lib.platforms.linux;
     mainProgram = "lyrecho";
   };
 })
